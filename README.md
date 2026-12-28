@@ -62,7 +62,7 @@ I'm a **Software Engineering undergraduate from Colombo, Sri Lanka**, building s
 
 </div>
 
-## 🐍 Contribution Snake
+<!-- ## 🐍 Contribution Snake
 
 <div align="center">
 
@@ -72,7 +72,7 @@ I'm a **Software Engineering undergraduate from Colombo, Sri Lanka**, building s
   <img alt="snake animation" src="https://raw.githubusercontent.com/Ddasunsandeepa/Ddasunsandeepa/output/snake-dark.svg" width="100%" />
 </picture>
 
-</div>
+</div> -->
 
 <div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
 
